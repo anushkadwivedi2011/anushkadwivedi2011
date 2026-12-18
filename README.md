@@ -1,18 +1,26 @@
-# Hi, I'm Anushka Dwivedi 👋
+# Hi, I'm Anushka Dwivedi
 
 ### Aspiring VLSI Engineer
 
-I'm currently pursuing my M.Tech in VLSI at Amity University Uttar Pradesh, Noida, with a strong interest in RTL design, digital systems, and ASIC development.
+Strong foundation in digital electronics, CMOS fundamentals, and ASIC design flow (RTL-to-GDSII). Skilled in RTL modeling using Verilog and SystemVerilog, with knowledge of functional verification, logic synthesis, and UVM.
 
-I enjoy working on digital design problems using Verilog and SystemVerilog, exploring FSM architectures and understanding RTL synthesis and design verification.
+## Education
 
-## 🎓 About Me
+**M.Tech in VLSI**  
+Amity University Uttar Pradesh, Noida  
+Aug 2025 – Present
 
-- Interested in RTL Design and Design Verification.
+**B.Tech in Electronics and Communication Engineering**  
+Galgotias College of Engineering and Technology, Greater Noida  
+Dec 2020 – Jun 2024
+
+## About Me
+
+- Interested in RTL Design, Functional Verification and ASIC design.
 - Completed a VLSI Design internship at NIELIT Centre of Excellence in Chip Design, Noida with exposure to the RTL-to-GDSII design flow.
 - Continuously strengthening my VLSI knowledge through practical digital design projects.
 
-## 🛠️ Technical Skills
+## Technical Skills
 
 - **HDLs:** Verilog, SystemVerilog
 - **EDA Tools:** Xilinx Vivado, EDA Playground, LTspice, Silvaco TCAD
@@ -21,14 +29,14 @@ I enjoy working on digital design problems using Verilog and SystemVerilog, expl
 - **Design Verification:** Functional Verification, Testbench Development, UVM Fundamentals
 - **Core Concepts:** CMOS Fundamentals, ASIC Design Flow, Logic Synthesis, DFT Fundamentals, STA
 
-## 💻 Featured Projects
+## Featured Projects
 
 ### Vending Machine Controller Using Moore & Mealy FSMs
 - Designed and synthesized two FSM architectures of a vending machine controller using Verilog HDL.
 - Compared hardware utilization, estimated power, and junction temperature using obtained synthesis reports.
 - Explored the impact of FSM architecture on digital design efficiency.
 
-## 📄 Publication
+## Publication
 
 **Verilog HDL Implementation of FSM-Based Vending Machine Controllers: A Comparative Study of Moore and Mealy Architecture**
 
@@ -36,13 +44,15 @@ I enjoy working on digital design problems using Verilog and SystemVerilog, expl
 
 [Read on IEEE Xplore](https://doi.org/10.1109/CHANDICON70877.2026.11767675)
 
-## 🌱 Currently Learning
+## Currently Learning
 
 - RTL Design and Optimization
-- SystemVerilog
-- Design Verification
+- Universal Verification Methodology (UVM)
+- Design for Testability (DFT)
 - ASIC Design Flow
 
 ---
 
 I'm continuously learning, building projects, and exploring opportunities in the semiconductor industry.
+
+Thank you for stopping by! Feel free to explore my repositories and connect with me.
