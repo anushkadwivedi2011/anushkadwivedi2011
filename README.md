@@ -16,7 +16,7 @@ Dec 2020 – Jun 2024
 
 ## About Me
 
-- Interested in RTL Design, Functional Verification and ASIC design.
+- Interested in RTL Design, Design Verification and ASIC Development.
 - Completed a VLSI Design internship at NIELIT Centre of Excellence in Chip Design, Noida with exposure to the RTL-to-GDSII design flow.
 - Continuously strengthening my VLSI knowledge through practical digital design projects.
 
@@ -47,7 +47,7 @@ Dec 2020 – Jun 2024
 ## Currently Learning
 
 - RTL Design and Optimization
-- Universal Verification Methodology (UVM)
+- Digital IC Design
 - Design for Testability (DFT)
 - ASIC Design Flow
 
