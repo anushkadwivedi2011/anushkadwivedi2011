@@ -27,7 +27,7 @@ Dec 2020 – Jun 2024
 - **Synopsys Tools:** VCS, Design Compiler, TestMAX
 - **Digital Design:** RTL Design, Combinational & Sequential Logic, FSM Design
 - **Design Verification:** Functional Verification, Testbench Development, UVM Fundamentals
-- **Core Concepts:** CMOS Fundamentals, ASIC Design Flow, Logic Synthesis, DFT Fundamentals, STA
+- **Core Concepts:** CMOS Fundamentals, ASIC Design Flow, Logic Synthesis, DFT Fundamentals, Static Timing Analysis (STA)
 
 ## Featured Projects
 
@@ -49,7 +49,6 @@ Dec 2020 – Jun 2024
 - RTL Design and Optimization
 - Digital IC Design
 - Design for Testability (DFT)
-- ASIC Design Flow
 
 ---
 
